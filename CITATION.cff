@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use 3D Model Benchmark in your research, please cite this software."
+type: software
+title: "3D Model Benchmark"
+authors:
+  - family-names: Matveev
+    given-names: Dmitry
+version: 1.1
+license: MIT
+repository-code: "https://github.com/eNote112/3DModelBenchmark"
+url: "https://github.com/eNote112/3DModelBenchmark"
+abstract: >
+  A Unity-based benchmarking tool for evaluating 3D model loading time,
+  rendering performance, memory consumption, and computational efficiency.
+  The application supports runtime OBJ model import, independent mesh
+  allocation, automated batch testing, and repeated performance measurements.
